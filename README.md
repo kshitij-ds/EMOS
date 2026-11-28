@@ -1,2 +1,0 @@
-# EMOS
-Rolverse
